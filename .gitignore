@@ -73,3 +73,14 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+# Android signing credentials (do not commit real values)
+android/app/signing.properties
+
+# Project temporary and build artifacts (avoid massive change counts)
+.tmp/
+android/tmpdex/
+android/tmpdex_local/
+android/**/*.apk
+
+# Keystore formats
+*.jks

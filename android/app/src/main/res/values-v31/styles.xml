@@ -1,0 +1,15 @@
+<resources>
+
+    <!-- Android 12+ system splash customization to avoid showing app icon -->
+    <style name="AppTheme" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <!-- Keep existing customizations -->
+        <item name="android:editTextBackground">@drawable/rn_edit_text_material</item>
+
+        <!-- Make system splash visually match JS splash and hide icon -->
+        <item name="android:windowSplashScreenBackground">#f2f1ec</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_transparent</item>
+        <item name="android:windowSplashScreenAnimationDuration">150</item>
+        <item name="postSplashScreenTheme">@style/AppTheme</item>
+    </style>
+
+</resources>
